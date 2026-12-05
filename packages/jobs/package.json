@@ -22,7 +22,7 @@
   "dependencies": {
     "@isms/domain": "workspace:*",
     "@isms/telemetry": "workspace:*",
-    "bullmq": "5.81.5",
+    "bullmq": "6.7.10",
     "ioredis": "5.11.1",
     "zod": "4.6.7"
   },
