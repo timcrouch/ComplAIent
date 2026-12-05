@@ -7,7 +7,7 @@
 # "isms-dist" export condition. See docs/security/architecture.md.
 # Literal FROM lines (not an ARG) so Dependabot can update the base image in every stage.
 
-FROM node:26.13-alpine3.24 AS base
+FROM node:26.14-alpine3.24 AS base
 ENV PNPM_HOME=/pnpm \
     PATH=/pnpm:$PATH \
     COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
@@ -37,7 +37,7 @@ RUN pnpm deploy --config.inject-workspace-packages=true --prod --offline --ignor
 # It runs on the WebAssembly ONNX runtime, so no native binding is needed (ADR-0011).
 RUN cd /out && EMBEDDINGS_CACHE_DIR=/out/.cache/models node --conditions=isms-dist dist/fetch-model.js
 
-FROM node:26.13-alpine3.24 AS runtime
+FROM node:26.14-alpine3.24 AS runtime
 ENV NODE_ENV=production \
     WORKER_HEALTH_PORT=9465 \
     EMBEDDINGS_CACHE_DIR=/app/.cache/models
