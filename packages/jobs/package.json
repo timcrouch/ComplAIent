@@ -29,9 +29,9 @@
   "devDependencies": {
     "@isms/config": "workspace:*",
     "@isms/tooling": "workspace:*",
-    "@types/node": "26.6.6",
-    "eslint": "10.13.0",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
     "typescript": "6.0.3",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
